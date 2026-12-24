@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crisp white document -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,24 L66,24 L78,36 L78,84 L30,84 Z" />
+    <!-- Folded corner -->
+    <path
+        android:fillColor="#E8D8D9"
+        android:pathData="M66,24 L66,36 L78,36 Z" />
+    <!-- PageMaker cyan edit bounding box -->
+    <path
+        android:strokeColor="#00B8D9"
+        android:strokeWidth="2.2"
+        android:pathData="M36,42 L72,42 L72,64 L36,64 Z" />
+    <!-- Corner handles -->
+    <path android:fillColor="#00B8D9" android:pathData="M34,40h4v4h-4z" />
+    <path android:fillColor="#00B8D9" android:pathData="M70,40h4v4h-4z" />
+    <path android:fillColor="#00B8D9" android:pathData="M34,62h4v4h-4z" />
+    <path android:fillColor="#00B8D9" android:pathData="M70,62h4v4h-4z" />
+    <!-- OCR edited red header line & body line -->
+    <path android:fillColor="#D9262E" android:pathData="M41,47h26v4h-26z" />
+    <path android:fillColor="#2A2E37" android:pathData="M41,55h19v3.5h-19z" />
+    <!-- Scan bar lines -->
+    <path android:fillColor="#8C93A0" android:pathData="M36,70h36v2.5h-36z" />
+    <path android:fillColor="#8C93A0" android:pathData="M36,75.5h24v2.5h-24z" />
+</vector>
